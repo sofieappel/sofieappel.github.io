@@ -9,6 +9,7 @@
 
 ## Results
 
+<img src="img/mississippi_delta_ndvi.html" width="49%" />
 
 ## Interpretations
 
