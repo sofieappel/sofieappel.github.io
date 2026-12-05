@@ -12,7 +12,7 @@ While the land remains some of the most fertile in the United States, the region
 losses during flooding
 
 <div style="text-align: center;">
-  <img src="img/precipitation_trends.png" width="49%" />
+  <img src="img/precipitation_trends.png" width="49%" >
 </div>
 
 linked to climate change? marginalized communities more impacted
@@ -27,17 +27,29 @@ Five datasets were used for this analysis, their uses are explained in the table
 |Dataset| Source |Purpose| Method of Access | 
 |---|---|---|---|
 |MS Delta regional authority| MARIS |Polygon data to narrow analysis to the MS Delta | API request |
-| MODIS/Terra vegetation indices 16-day 250m | NASA| NDVI data to analyze impact of flooding on vegetation |Direct HTTP file download |
-| Cropland data layer | USDA | Used to filter NDVI data to only farmland | API request |
-| Global summary of the year temperature and precipitation | NOAA| Used to investigate climate variables in the region| Direct csv file download|
+| MODIS/Terra vegetation indices 16-day 250m | NASA| NDVI data to analyze impact of flooding on vegetation |API-based retrieval through NASA AppEEARS |
+| Cropland data layer | USDA | Used to filter NDVI data to only farmland | Direct HTTP ZIP file download |
+| Global summary of the year (GSOY) temperature and precipitation | NOAA| Used to investigate climate variables in the region| Direct csv file download|
 |Commodity costs and returns | USDA| Crop yield and revenue data|Direct csv file download|
+
+The MARIS MS Delta regional authority dataset was acquired to establish the geographic boundaries of the study area. This polygon was used to spatially filter the other datasets so that the analysis focused specifically on the Delta region. 
 
 This analysis was split into two research questions: 
 
 1. How did the 2019 flooding impact crops in the Mississippi Delta?
-2. How will climate change impact crop yields in the future for the region?
+2. How are historical climate trends related to crop yields in the Mississippi Delta?
+   
+To investigate the first research question, MODIS NDVI raster data from 2017 to 2023 was obtained using NASA's AppEEARS data service. The USDA Cropland Data Layer was used to identify agricultural areas within the Mississippi Delta. The cropland data were reprojected to match the 250-meter NDVI raster resolution, and a mask was created to retain pixels where at least 50% of the pixel area was classified as cropland. NDVI values outside of these cropland areas were excluded. The spatial average NDVI across the remaining cropland pixels was then calculated for each observation date to examine changes in vegetation greenness over time. The use of NDVI in this context assumes that vegetation health is an indicator of crop health. 
 
+<img src="img/ndvi_time_series.png" width="49%" />
 
+The plot shows seasonal trends in average cropland NDVI, including a decrease in peak NDVI during 2019. This observation is further investigated in the Results section.
+
+The second research question was investigated using historical climate data from NOAA's Global Summary of the Year (GSOY) dataset and crop yield data from the USDA Commodity Costs and Returns dataset. Historical data from 1997 to 2025 were collected to examine longer-term relationships between climate conditions and crop yield. 
+
+Three csv files were directly downloaded from the USDA for crop yield data for cotton, rice, and soybeans. These datasets were concatenated to create a larger dataset that contained 14796 observations and 10 features, including commodity, category, item, units, size, region, country, year, value, and survey base year. For this analysis, the relevant features were commodity, item, value, and year. 
+
+NOAA climate data were used to obtain average annual temperature and precipitiation measurements. Due to download size limitations with NOAA Climate Data Online, statewide Mississippi climate data were collected rather than data exclusively within the Mississippi Delta. This assumes that statewide climate trends provide a reasonable approximation of broader climate patterns in the Delta.
 
 ## Results
 
@@ -52,6 +64,7 @@ This analysis was split into two research questions:
 
 
 ## Interpretations
+
 
 
 ## References
