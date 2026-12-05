@@ -11,6 +11,10 @@ While the land remains some of the most fertile in the United States, the region
 
 losses during flooding
 
+<div style="text-align: center;">
+  <img src="img/precipitation_trends.png" width="49%" />
+</div>
+
 linked to climate change? marginalized communities more impacted
 
 This project investigates the impact of the 2019 Mississippi River floods, as well as the possible impacts climate change could bring to the region. 
@@ -28,11 +32,24 @@ Five datasets were used for this analysis, their uses are explained in the table
 | Global summary of the year temperature and precipitation | NOAA| Used to investigate climate variables in the region| Direct csv file download|
 |Commodity costs and returns | USDA| Crop yield and revenue data|Direct csv file download|
 
+This analysis was split into two research questions: 
+
+1. How did the 2019 flooding impact crops in the Mississippi Delta?
+2. How will climate change impact crop yields in the future for the region?
+
 
 
 ## Results
 
+### NDVI before, during, and after the flood year:
+
 <embed type="text/html" src="img/mississippi_delta_ndvi.html" width="49%" />
+
+### Climate change investigation:
+
+<img src="img/temperature_trendline.png" width="49%" />
+
+
 
 ## Interpretations
 
