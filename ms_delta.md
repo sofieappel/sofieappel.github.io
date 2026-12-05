@@ -1,6 +1,6 @@
 # Farming in the Mississippi Delta: Impacts of 2019 Flooding and Climate Change
 
-## Introduction (background + motivation)
+## Introduction
 
 The Mississippi Delta is a region of rich soil and history. The Yazoo and Mississippi Rivers intersect at the southern tip of this region. Trace these rivers north, and the land in between the two rivers is extremely fertile due to the nutrients the rivers both provide. This land has been utilized by humans for thousands of years with first agricultural practices starting in 1000 B.C. (Wilson). 
 
