@@ -2,9 +2,32 @@
 
 ## Introduction (background + motivation)
 
+The Mississippi Delta is a region of rich soil and history. The Yazoo and Mississippi Rivers intersect at the southern tip of this region. Trace these rivers north, and the land in between the two rivers is extremely fertile due to the nutrients the rivers both provide. This land has been utilized by humans for thousands of years with first agricultural practices starting in 1000 B.C. (Wilson). 
+
+Once colonized in the 1800s, cotton plantations replaced the forests and marshes with the exploitation of slave labor. 
+
+While the land remains some of the most fertile in the United States, the region sees high rates of poverty ranging from 30-40%, compared to the national average of 12% (U.S. Commission on Civil Rights). 
+
+
+losses during flooding
+
+linked to climate change? marginalized communities more impacted
+
+This project investigates the impact of the 2019 Mississippi River floods, as well as the possible impacts climate change could bring to the region. 
 
 
 ## Methods
+
+Five datasets were used for this analysis, their uses are explained in the table below. 
+
+|Dataset| Source |Purpose| Method of Access | 
+|---|---|---|---|
+|MS Delta regional authority| MARIS |Polygon data to narrow analysis to the MS Delta | API request |
+| MODIS/Terra vegetation indices 16-day 250m | NASA| NDVI data to analyze impact of flooding on vegetation |Direct HTTP file download |
+| Cropland data layer | USDA | Used to filter NDVI data to only farmland | API request |
+| Global summary of the year temperature and precipitation | NOAA| Used to investigate climate variables in the region| Direct csv file download|
+|Commodity costs and returns | USDA| Crop yield and revenue data|Direct csv file download|
+
 
 
 ## Results
@@ -29,3 +52,5 @@ National Centers for Environmental Information. (2026). *Global summary of the y
 National Agricultural Statistics Service. (2026). *Research and science - Cropland data layer releases*. U.S. Department of Agriculture. https://www.nass.usda.gov/research-and-science/cropland/release 
 
 U.S. Commission on Civil Rights. (2001). *Racial and ethnic tensions in American communities: Poverty, inequality, and discrimination Volume VII: The Mississippi Delta Report*. https://www.usccr.gov/files/pubs/msdelta/ch1.htm 
+
+Wilson, Charles Reagan. (2004). *Mississippi Delta*. Southern Spaces. https://doi.org/10.18737/M7J59N
