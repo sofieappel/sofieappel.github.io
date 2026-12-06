@@ -54,7 +54,7 @@ NOAA climate data were used to obtain average annual temperature and precipitiat
 
 ### NDVI before, during, and after the flood year:
 
-<iframe type="text/html" src="img/mississippi_delta_ndvi.html" width="49%" style="border:none;"></iframe>
+<iframe type="text/html" src="../img/mississippi_delta_ndvi.html" width="49%" style="border:none;"></iframe>
 
 *Figure 3: NDVI decreased from 2018 to 2019, and increased back to usual in 2020.*
 
