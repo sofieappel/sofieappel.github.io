@@ -1,6 +1,6 @@
 # Farming in the Mississippi Delta: Impacts of 2019 Flooding and Climate Change
 
-Codebase for this project is located (here)[https://github.com/sofieappel/earth_analytics_final_project].
+Codebase for this project is located [here](https://github.com/sofieappel/earth_analytics_final_project).
 
 ## Introduction
 
