@@ -87,8 +87,11 @@ This regression showed as temperature increases, cotton yields increase as well.
 
 ## Interpretations
 
+The NDVI map of the Delta region shows how July NDVI significantly decreased from 2018 to 2019, then rebounded in 2020. This study operates under the assumption that NDVI is an indicator of crop health and yield. 
 
+The climate investigation reveals two known facts about climate and agriculture: temperatures are increasing on average due to climate change, and as temperature increases, cotton yield increases as well. This second finding is intuitive since cotton is often grown in warmer climates. There was not enough accessible data to what extreme temperatures may do to crop yields. 
 
+Further research into extreme climate events and their impact on the region may be more revealing to how climate change will affect agriculture in the Mississippi Delta. 
 
 ## References
 
