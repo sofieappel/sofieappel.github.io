@@ -11,7 +11,7 @@ While the land remains some of the most fertile in the United States, the region
 One climate disaster that devastated the region was the 2019 Mississippi River flooding. Higher than average rains in 2018 and 2019 caused overflow from the Mississippi to backflow into the Yazoo River, leading to the Yazoo Backwater Flood of 2019 as well (Ashwell). This flooding led to damages to homes, infrastructure, and crops, flooding more than 500,000 acres of farmland and adding up to more than $800 million of losses in crops for the farming season.
 
 <div style="text-align: center;">
-  <img src="img/precipitation_trends.png" width="49%" >
+  <img src="img/precipitation_trends.png" width="99%" >
 </div>
 
 *Figure 1: Average annual precipitation in Mississippi was much higher in 2019 than other years, leading to flooding in the state.*
