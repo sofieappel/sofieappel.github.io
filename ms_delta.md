@@ -1,5 +1,7 @@
 # Farming in the Mississippi Delta: Impacts of 2019 Flooding and Climate Change
 
+Codebase for this project is located (here)[https://github.com/sofieappel/earth_analytics_final_project].
+
 ## Introduction
 
 The Mississippi Delta is a region of rich soil and history. The Yazoo and Mississippi Rivers intersect at the southern tip of this region. Trace these rivers north, and the land in between the two rivers is extremely fertile due to the nutrients the rivers both provide. This land has been utilized by humans for thousands of years with first agricultural practices starting in 1000 B.C. (Wilson). 
@@ -54,7 +56,7 @@ NOAA climate data were used to obtain average annual temperature and precipitiat
 
 ### NDVI before, during, and after the flood year:
 
-<iframe type="text/html" src="./img/mississippi_delta_ndvi.html" width="49%" style="border:none;"></iframe>
+<iframe type="text/html" src="img/mississippi_delta_nvdi.html" width="49%" style="border:none;"></iframe>
 
 *Figure 3: NDVI decreased from 2018 to 2019, and increased back to usual in 2020.*
 
