@@ -4,12 +4,9 @@
 
 The Mississippi Delta is a region of rich soil and history. The Yazoo and Mississippi Rivers intersect at the southern tip of this region. Trace these rivers north, and the land in between the two rivers is extremely fertile due to the nutrients the rivers both provide. This land has been utilized by humans for thousands of years with first agricultural practices starting in 1000 B.C. (Wilson). 
 
-Once colonized in the 1800s, cotton plantations replaced the forests and marshes with the exploitation of slave labor. 
+While the land remains some of the most fertile in the United States, the region experiences high rates of poverty ranging from 30-40%, compared to the national average of 12% (U.S. Commission on Civil Rights). This, and its geographical location, makes it especially vulnerable to climate change. According to The U.S. Climate Vulnerability Index created by the Environmental Defense Fund, counties in the Mississippi Delta are some of the most vulnerable in the nation, most being ranked in the 98th percentile. 
 
-While the land remains some of the most fertile in the United States, the region experiences high rates of poverty ranging from 30-40%, compared to the national average of 12% (U.S. Commission on Civil Rights). According to The U.S. Climate Vulnerability Index created by the Environmental Defense Fund, counties in the Mississippi Delta are some of the most vulnerable in the nation, some being ranked in the 98th percentile. 
-
-
-losses during flooding
+One climate disaster that devastated the region was the 2019 Mississippi River flooding. Higher than average rains in 2018 and 2019 caused overflow from the Mississippi to backflow into the Yazoo River, leading to the Yazoo Backwater Flood of 2019 as well (Ashwell). This flooding led to damages to homes, infrastructure, and crops, flooding more than 500,000 acres of farmland and adding up to more than $800 million of losses in crops for the farming season.
 
 <div style="text-align: center;">
   <img src="img/precipitation_trends.png" width="49%" >
@@ -17,9 +14,7 @@ losses during flooding
 
 *Figure 1: Average annual precipitation in Mississippi was much higher in 2019 than other years, leading to flooding in the state.*
 
-linked to climate change? marginalized communities more impacted
-
-This project investigates the impact of the 2019 Mississippi River floods, as well as the possible impacts climate change could bring to the region. 
+This project investigates the impact of the 2019 Mississippi River floods, as well as the possible impacts climate change could bring to the region through the use of the Normalized Difference Vegetation Index (NDVI) and linear regression of climate variables and crop yield.
 
 
 ## Methods
