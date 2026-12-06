@@ -6,7 +6,7 @@ The Mississippi Delta is a region of rich soil and history. The Yazoo and Missis
 
 Once colonized in the 1800s, cotton plantations replaced the forests and marshes with the exploitation of slave labor. 
 
-While the land remains some of the most fertile in the United States, the region sees high rates of poverty ranging from 30-40%, compared to the national average of 12% (U.S. Commission on Civil Rights). 
+While the land remains some of the most fertile in the United States, the region experiences high rates of poverty ranging from 30-40%, compared to the national average of 12% (U.S. Commission on Civil Rights). According to The U.S. Climate Vulnerability Index created by the Environmental Defense Fund, counties in the Mississippi Delta are some of the most vulnerable in the nation, some being ranked in the 98th percentile. 
 
 
 losses during flooding
@@ -14,6 +14,8 @@ losses during flooding
 <div style="text-align: center;">
   <img src="img/precipitation_trends.png" width="49%" >
 </div>
+
+*Figure 1: Average annual precipitation in Mississippi was much higher in 2019 than other years, leading to flooding in the state.*
 
 linked to climate change? marginalized communities more impacted
 
@@ -43,6 +45,8 @@ To investigate the first research question, MODIS NDVI raster data from 2017 to 
 
 <img src="img/ndvi_time_series.png" width="49%" />
 
+*Figure 2: Average NDVI in the MS Delta showed a dip in peak value in 2019, the year of strong flooding in the region.*
+
 The plot shows seasonal trends in average cropland NDVI, including a decrease in peak NDVI during 2019. This observation is further investigated in the Results section.
 
 The second research question was investigated using historical climate data from NOAA's Global Summary of the Year (GSOY) dataset and crop yield data from the USDA Commodity Costs and Returns dataset. Historical data from 1997 to 2025 were collected to examine longer-term relationships between climate conditions and crop yield. 
@@ -57,13 +61,32 @@ NOAA climate data were used to obtain average annual temperature and precipitiat
 
 <embed type="text/html" src="img/mississippi_delta_ndvi.html" width="49%" />
 
+*Figure 3: NDVI decreased from 2018 to 2019, and increased back to usual in 2020.*
+
 ### Climate change investigation:
+
+To investigate climate change in Mississippi, an ordinary least squares linear regression was run on temperature from 1997-2025. 
 
 <img src="img/temperature_trendline.png" width="49%" />
 
+*Figure 4: Average annual temperature has increased over time in Mississippi.*
 
+This regression reveals that temperature has been climbing by about 0.11&deg;F every year, or about 3&deg;F over the 28 years of the study. 
+
+Using a nested for loop, 6 additional linear regressions were run on three different crop yield types (cotton, rice, and soybeans) and two climate variables (average annual temperature and precipitation). Of the six regressions, only cotton yield versus temperature yielded statistically significant results. 
+
+<img src="img/regressions.png" width="49%" />
+
+*Figure 5: Cotton yield and temperature show a statistically significant relationship, where, as temperature increases, cotton yield increases as well.*
+
+<img src="img/Cotton_TAVG_regression.png" width="49%" />
+
+*Figure 6: Linear regression of cotton yield in the Mississippi Delta and average annual temperature in Mississippi.*
+
+This regression showed as temperature increases, cotton yields increase as well.
 
 ## Interpretations
+
 
 
 
@@ -72,6 +95,8 @@ NOAA climate data were used to obtain average annual temperature and precipitiat
 Ashwell, N., Brooks, M., Lacy C., Aust, P., Carter, E., Harvard, S., Vandevere, P. (2020). *Final Report: Survey of overlooked costs of the 2019 backwater flood in the Yazoo Mississippi Delta*. Mississippi State University Extension Service. https://extension.msstate.edu/publications/final-report-survey-overlooked-costs-the-2019-backwater-flood-the-yazoo-mississippi-delta 
 
 Economic Research Service. (2026). *Commodity Costs and Returns*. U.S. Department of Agriculture. https://www.ers.usda.gov/data-products/commodity-costs-and-returns
+
+Environmental Defense Fund. (2026). *The U.S. Climate Vulnerability Index*. https://map.climatevulnerabilityindex.org/map/cvi_overall/usa?mapBoundaries=Tract&mapFilter=0&reportBoundaries=Tract&geoContext=State
 
 Mississippi Automated Resource Information System. (2024). *MS Delta Regional Authority*. https://maris.mississippi.edu/MARISdata/Boundaries/MS_DeltaRegionalAuthority_2024.zip 
 
